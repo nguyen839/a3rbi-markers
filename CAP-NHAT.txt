@@ -1,0 +1,95 @@
+﻿================ A3RBI MARKERS — CÓ GÌ MỚI (2.1 → 3.0) ================
+
+BẢN 3.0 (14/12/2026)  — bản phát hành, có bộ cài
+  + Bộ cài A3rbiMarkers-3.0-setup.exe: không cần quyền admin, có lối tắt Start Menu /
+    Desktop. Cài đè bản mới vẫn giữ cài đặt, log, ảnh debug và key của bạn.
+  + Tự báo khi có bản mới (GitHub Releases). F10 › Hỗ trợ › Cập nhật: tải, cài đè, tự mở lại.
+  + Màn "Bắt đầu" 3 bước ở lần chạy đầu: chế độ màn hình, hiệu chỉnh, test thử. Có trạng thái
+    thật (đã thấy game chưa, đã căn chỉnh chưa, đang thấy mấy quái). Mở lại ở F10 › Hỗ trợ.
+  + Nút "Gửi lỗi" (F10 › Hỗ trợ): tạo file zip trên Desktop gồm log, cài đặt (không kèm
+    key/mật khẩu) và vài ảnh debug gần nhất để bạn tự gửi admin. App không tự gửi gì.
+  + Phát hiện game đang Fullscreen độc quyền (overlay không hiện được): hiện băng đỏ nhắc
+    chuyển sang Borderless Fullscreen và ghi vào radar_log.txt.
+  * Nhiều màn hình + phóng to Windows 125/150/175/200%: overlay khớp từng pixel với vùng game
+    (trước đây có thể lệch 1 px ở mức phóng to lẻ). Báo lỗi phóng to cho đúng màn chứa game.
+  * Sửa lỗi 2.9.1: overlay có thể không vẽ được gì (lỗi nội bộ khi vẽ đồng hồ Vitus).
+  + Ghi rõ quyền riêng tư trong app và hướng dẫn: app chỉ đọc màn hình trên máy bạn, không
+    gửi ảnh màn hình đi đâu.
+
+BẢN 2.9.1 (14/12/2026)  — củng cố
+  * Đồng hồ Vitus không còn lấy nhầm giờ của cục khác khi quay camera.
+  * Nhặt 1 cục thì đúng đồng hồ cục đó mất, các cục khác giữ nguyên giờ.
+  * Không mở bản đồ: quay camera đi chỗ khác không làm mất đồng hồ nữa.
+  * Không còn nháy "0:00" khi app thấy nhầm trong tích tắc.
+  * Alt-Tab ra ngoài: đồng hồ Vitus không vẽ đè lên cửa sổ khác.
+  * Thông báo (F7, F8, lưu cài đặt...) không che dòng giờ Vitus nữa.
+  * Cảnh báo AFK không còn kêu nhầm ngay sau khi đóng menu hoặc Alt-Tab về.
+  * Bấm Enter ở màn đăng nhập không còn chạy 2 lần hoặc báo sai mật khẩu.
+  * Bộ đếm Vitus chạy ở mức ưu tiên thấp để nhường CPU cho game, và tự
+    phục hồi khi lỗi chụp màn hình.
+
+BẢN 2.9 (14/12/2026)
+  * Đồng hồ Vitus chính xác hơn: app đếm Vitus trên BẢN ĐỒ (bản đồ góc và bản
+    đồ phủ M) làm chuẩn, màn hình chỉ để đặt đồng hồ cạnh icon. Quay camera
+    làm icon khuất rồi hiện lại vẫn giữ đúng giờ cũ, không bị đếm lại từ 0.
+  + Dòng "Vitus 1:23 · 0:41" ở góc dưới trái: xem giờ mọi cục Vitus đang rơi.
+
+BẢN 2.8
+  + Đồng hồ Vitus: cạnh mỗi icon Vitus Essence rơi trên màn hình hiện số phút
+    đã rơi (tính từ lúc app thấy icon). Xanh lúc mới rơi, sau 90 giây đổi
+    vàng, sau 3 phút đỏ nhấp nháy (Vitus hay biến mất sau 1–3 phút).
+    Nhận icon ở MỌI màu HUD (mặc định trắng, hay màu bạn tự chọn trong game).
+    Nhặt rồi thì đồng hồ tự biến mất.
+    Chỉnh trong F10 › Hỗ trợ (bật/tắt, mốc đổi màu).
+
+BẢN 2.7
+  * Giao diện mới: nền tối trầm, một màu nhấn xanh thép dịu. Gọn, dễ đọc,
+    chuyên nghiệp hơn. Công tắc gạt mới, cửa sổ có bóng đổ mềm.
+  * Dòng chữ trong game (trạng thái, thông báo, cảnh báo AFK) dịu mắt hơn.
+    Màu marker vẫn giữ như bạn chọn.
+  * Cài đặt cảnh báo AFK chuyển sang tab "Hỗ trợ".
+
+BẢN 2.6
+  + Cảnh báo AFK: không chạm chuột/phím quá 60 giây (đang trong game) thì
+    hiện khung cam giữa màn hình + tiếng bíp mỗi 10 giây. Chạm 1 cái là tắt.
+    Hợp cho support nghỉ tay sau khi prebuff. Chỉnh trong F10 › Hỗ trợ
+    (bật/tắt, 20–120 giây, bật/tắt tiếng bíp).
+    App chỉ ghi THỜI ĐIỂM có bấm, không ghi phím gì, không tự bấm thay bạn.
+  + Đăng nhập chỉ cần ID + mật khẩu: tài khoản có thể đóng gói sẵn trong app.
+    (Vẫn dùng được kiểu cũ: chép file license.key cạnh A3rbiMarkers.exe.)
+  + F9 lưu thêm ảnh cả màn hình (thư mục debug\) — để gửi admin khi báo lỗi.
+
+BẢN 2.5
+  + Mũi tên CAM "hướng đông quái nhất" kèm số quái:
+      - trong tầm nhìn: chữ V cam nằm trên hàng marker;
+      - ngoài tầm nhìn: mũi tên đôi ở rìa trái/phải ("sau lưng" nếu ở phía sau).
+    Tiện cho Survival/Defense: biết quay về đâu để kéo quái / nuke.
+    Chỉnh trong F10 › Marker (bật/tắt, hiện khi có từ N quái).
+
+BẢN 2.4
+  * Marker giờ CHỈ BÁO HƯỚNG có quái, gọn và dễ nhìn hơn:
+      - mọi marker nằm trên 1 hàng ngang ngang tầm hồng tâm;
+      - quái tầng trên nhích lên, tầng dưới nhích xuống;
+      - mỗi quái 1 marker: bỏ các bản "bóng mờ" của quái vừa khuất (trước
+        trông như bị nhân đôi); quái chồng hướng nhau gộp thành 1 kèm số đếm.
+    Chỉnh độ cao hàng marker / độ lệch tầng trong F10 › Marker.
+  + Tự căn chỉnh hướng ngang: mỗi lần bạn ngắm trúng quái (game hiện 4 vạch
+    vàng quanh tâm ngắm, kể cả sau tường) app tự chỉnh cho marker khớp hơn.
+
+BẢN 2.3
+  + Marker xoay theo chuột TỨC THÌ: không còn trễ/trượt khi quay camera nhanh
+    (app tự học độ nhạy chuột của bạn sau ~20 giây mở bản đồ và xoay).
+  + Mượt hơn trên máy khá: mặc định vẽ 120 hình/giây, quét bản đồ 90 lần/giây
+    (máy yếu chỉnh lại trong F10 › Hiệu năng).
+  * Sửa lỗi ở Arsenal / menu app tưởng có bản đồ và hiện marker linh tinh.
+
+BẢN 2.2
+  + Tên mới: A3rbi Markers. Giao diện đăng nhập mới.
+  + Bảng cài đặt trong game: bấm F10 (kiểu/màu/cỡ marker, hiệu năng, căn chỉnh),
+    đổi gì thấy ngay.
+  + Bù xoay camera, mở app nhanh hơn, sửa lỗi phóng to màn hình (DPI) trên laptop.
+
+AN TOÀN: app chỉ ĐỌC hình trên màn hình và đọc chuột. Không đọc bộ nhớ game,
+không sửa file game, không gửi phím/chuột vào game.
+
+PHÍM TẮT: F10 cài đặt · F8 bật/tắt · F7 căn tâm · F9 lưu ảnh debug · End thoát
